@@ -5,9 +5,13 @@ project(ALib_CBWatcher VERSION 0.1)  # Project name for IDE`s
 #-------------------------------------------------------------------------------------------------------------
 find_package(PkgConfig REQUIRED)
 pkg_check_modules(FFMPEG REQUIRED IMPORTED_TARGET
-    libavformat
-    libavcodec
-    libavutil
+    libavformat    # Containers, demuxing/muxing, I/O protocols
+    libavcodec     # Decoders and encoders (video, audio, images)
+    libavutil      # Core utilities, AVFrame, pixel descriptors, imgutils
+    libswscale     # Image scaling and pixel format conversion (YUV <-> RGB/RGBA)
+    libswresample  # Audio resampling and sample format conversion
+    libavfilter    # Filter graphs (crop, scale, overlay, etc.)
+    libavdevice    # Device capture (camera, screen, audio input)
 )
 #-------------------------------------------------------------------------------------------------------------
 add_library(ALib_CBWatcher STATIC)  # Create a static library
