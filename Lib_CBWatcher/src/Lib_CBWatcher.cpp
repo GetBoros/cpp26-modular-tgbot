@@ -4,6 +4,7 @@ module;
 module Lib_CBWatcher;
 //------------------------------------------------------------------------------------------------------------
 import std;
+
 import AFFmpeg_Probe;
 //------------------------------------------------------------------------------------------------------------
 
@@ -15,6 +16,8 @@ import AFFmpeg_Probe;
 void Handle_CBWatcher()
 {
     AFFmpeg_Probe ffmpeg_probe;
+
+    ffmpeg_probe.Show_Image_Info("/home/get_boros/Downloads/Other/Avatar.jpg");
 
 }
 //------------------------------------------------------------------------------------------------------------

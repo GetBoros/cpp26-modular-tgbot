@@ -3,16 +3,14 @@ module;
 
 export module AFFmpeg_Probe;
 //------------------------------------------------------------------------------------------------------------
-export struct SImage_Info
-{
-
-};
+import std;
 //------------------------------------------------------------------------------------------------------------
 export class AFFmpeg_Probe
 {
-    public:
+public:
+    void Show_Image_Info(std::string_view image_path) const;  // Prints image stream and pixel metadata to stdout
 
-    private:
+private:
 
 };
 //------------------------------------------------------------------------------------------------------------
