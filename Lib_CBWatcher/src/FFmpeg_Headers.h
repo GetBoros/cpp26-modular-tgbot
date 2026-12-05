@@ -20,6 +20,7 @@ extern "C"
 {
 #endif
 
+// IWYU pragma: begin_exports
 #include <libavformat/avformat.h>      // Containers, demuxing/muxing, I/O protocols
 #include <libavcodec/avcodec.h>        // Video/audio/image decoders and encoders
 #include <libavutil/avutil.h>          // Core types, logging, error codes
@@ -29,6 +30,7 @@ extern "C"
 #include <libswresample/swresample.h>  // Audio resampling and format conversion
 #include <libavfilter/avfilter.h>      // Filter graphs (crop, scale, overlay)
 #include <libavdevice/avdevice.h>      // Device capture (webcam, screen, audio)
+// IWYU pragma: end_exports
 
 #ifdef __cplusplus
 }
