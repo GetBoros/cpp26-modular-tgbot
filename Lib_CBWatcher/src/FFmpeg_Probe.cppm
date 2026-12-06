@@ -10,7 +10,5 @@ export class AFFmpeg_Probe
 public:
     void Show_Image_Info(std::string_view image_path) const;  // Prints image stream and pixel metadata to stdout
 
-private:
-
 };
 //------------------------------------------------------------------------------------------------------------
