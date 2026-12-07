@@ -3,6 +3,9 @@
 // Pre-include standard headers outside extern "C" so libstdc++ wrappers (<math.h>, <stdlib.h>, etc.)
 // do not give C language linkage to std:: internals and conflict with `import std;`
 #include <errno.h>
+#include <stdio.h>
+#include <string.h>
+#include <time.h>
 #include <float.h>
 #include <inttypes.h>
 #include <limits.h>
@@ -10,10 +13,7 @@
 #include <stdarg.h>
 #include <stddef.h>
 #include <stdint.h>
-#include <stdio.h>
 #include <stdlib.h>
-#include <string.h>
-#include <time.h>
 //------------------------------------------------------------------------------------------------------------
 #ifdef __cplusplus
 extern "C"
