@@ -17,11 +17,11 @@ import Lib_Server;
 //------------------------------------------------------------------------------------------------------------
 int main()
 {
-    Handle_CBWatcher();
+    // Handle_CBWatcher();
 
     // Handle_Lib_Server();
     // Handle_Lib_Server();
-    // Handle_Clicker();
+    Handle_Clicker();
     // Handle_Module();
 
     return 0;
