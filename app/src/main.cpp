@@ -3,7 +3,7 @@
 //------------------------------------------------------------------------------------------------------------
 import std;
 //------------------------------------------------------------------------------------------------------------
-// import Lib_Module;
+import Lib_Module;
 // import Lib_CBWatcher;
 // import Lib_TGBot;
 // import Lib_Clicker;
@@ -17,10 +17,11 @@ import std;
 //------------------------------------------------------------------------------------------------------------
 int main()
 {
+    Handle_Module();
+    
     // Handle_CBWatcher();
     // Handle_Lib_Server();
     // Handle_Lib_Server();
-    // Handle_Module();
     // Handle_Clicker();
 
     return 0;
