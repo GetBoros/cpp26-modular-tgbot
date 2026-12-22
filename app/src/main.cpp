@@ -17,7 +17,7 @@ import Lib_Module;
 //------------------------------------------------------------------------------------------------------------
 int main()
 {
-    Handle_Module();  // Examples cpp26
+    Handle_Module();  // Examples cpp26 reflection
     
     // Handle_CBWatcher();
     // Handle_Lib_Server();
