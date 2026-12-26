@@ -4,9 +4,9 @@
 import std;
 //------------------------------------------------------------------------------------------------------------
 import Lib_Module;
+import Lib_Clicker;
 // import Lib_CBWatcher;
 // import Lib_TGBot;
-// import Lib_Clicker;
 // import Lib_Server;
 //------------------------------------------------------------------------------------------------------------
 
@@ -17,12 +17,12 @@ import Lib_Module;
 //------------------------------------------------------------------------------------------------------------
 int main()
 {
-    Handle_Module();  // Examples cpp26 reflection and other
+    // Handle_Module();  // Examples cpp26 reflection and other
     
     // Handle_CBWatcher();
     // Handle_Lib_Server();
     // Handle_Lib_Server();
-    // Handle_Clicker();
+    Handle_Clicker();
 
     return 0;
 }
