@@ -17,7 +17,7 @@ import Lib_Clicker;
 //------------------------------------------------------------------------------------------------------------
 int main()
 {
-    // Handle_Module();  // Examples cpp26 reflection and other
+    // Handle_Module();  // Examples cpp26 reflection and other useful
     
     // Handle_CBWatcher();
     // Handle_Lib_Server();
